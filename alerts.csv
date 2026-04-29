@@ -1,0 +1,7 @@
+time,user,ip,type,severity,score,description,context
+2026-04-28 02:12:00,root,45.88.12.5,Succès après plusieurs échecs,CRITIQUE,120,Connexion réussie après 5 échecs. Cela peut indiquer qu'un mot de passe a été trouvé.,"IP inconnue, Compte sensible, Heure inhabituelle"
+2026-04-28 10:03:00,admin,192.168.1.20,Succès après plusieurs échecs,CRITIQUE,105,Connexion réussie après 5 échecs. Cela peut indiquer qu'un mot de passe a été trouvé.,"IP inconnue, Compte sensible"
+2026-04-28 02:11:00,root,45.88.12.5,Possible attaque brute force,CRITIQUE,100,5 tentatives échouées détectées en moins de 120 secondes pour l'utilisateur root.,"IP inconnue, Compte sensible, Heure inhabituelle"
+2026-04-28 10:01:20,admin,192.168.1.20,Possible attaque brute force,ÉLEVÉ,85,5 tentatives échouées détectées en moins de 120 secondes pour l'utilisateur admin.,"IP inconnue, Compte sensible"
+2026-04-28 02:12:00,root,45.88.12.5,Connexion depuis IP inconnue,ÉLEVÉ,85,Connexion réussie depuis une adresse IP inconnue : 45.88.12.5.,"IP inconnue, Compte sensible, Heure inhabituelle"
+2026-04-28 10:03:00,admin,192.168.1.20,Connexion depuis IP inconnue,ÉLEVÉ,70,Connexion réussie depuis une adresse IP inconnue : 192.168.1.20.,"IP inconnue, Compte sensible"
